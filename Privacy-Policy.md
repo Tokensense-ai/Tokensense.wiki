@@ -29,7 +29,7 @@ We use your information for the following purposes:
 
 
 
-<!--StartFragment--><meta http-equiv="Content-Type" content="text/html; charset=utf-8"></meta><style><!--br {mso-data-placement:same-cell;}--> td {white-space:nowrap;border:0.5pt solid #dee0e3;font-size:10pt;font-style:normal;font-weight:normal;vertical-align:middle;word-break:normal;word-wrap:normal;}</style><byte-sheet-html-origin data-id="1737701207778" data-version="4" data-is-embed="true" data-grid-line-hidden="false" data-copy-type="col">
+
 Purpose | Why and how we use your information | Legal basis | Categories of information
 -- | -- | -- | --
 Operating and administering the Services | Providing and maintaining the content and functionality of the Services. Carrying out obligations arising from our contract with you. Creating your account and profile. Facilitating payments and transactions, including for the purchase of premium features, and managing your rewards. Responding to your inquiries, comments, feedback or questions, and troubleshooting. Managing our relationship with you, which includes sending administrative information to you relating to our Services. | Contractual necessity | Account information. Profile information. Messages and content. Interests and preferences. Payments, transactions, and rewards. Device and network data. Usage data.
@@ -39,7 +39,6 @@ Analyzing trends in the use of the Services | Aggregating, anonymizing, and deid
 Marketing and advertising the Services | Sending you information by email that we believe will be of interest to you, such as information about our Services, features, and surveys. Displaying and targeting advertisements about our Services on the internet. | Legitimate interests. Consent, where required by applicable laws | Account information. Device and network data. Usage data
 Enforcing our agreements, complying with legal obligations, and defending against legal claims and disputes | Enforcing and complying with our terms and policies. Protect our and others’ rights, privacy, safety, or property. Ensuring the integrity of our Services. Verifying the age of registered users. Defending against legal claims and disputes. Recovering payments due to us. Keeping records of transactions, and complying with legal process. | Legitimate interests. Legal obligation | Account information. Profile information. Messages and content. Interests and preferences. Payments, transactions, and rewards. Device and network data. Usage data.
 
-</byte-sheet-html-origin><!--EndFragment-->
 
 
 
