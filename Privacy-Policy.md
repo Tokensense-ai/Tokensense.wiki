@@ -25,7 +25,7 @@ We automatically log the following information about you, your computer or mobil
 2. How we use your information
 2.1 Use of your information
 We use your information for the following purposes:
-<!--StartFragment--><meta http-equiv="Content-Type" content="text/html; charset=utf-8"></meta><style><!--br {mso-data-placement:same-cell;}--> td {white-space:nowrap;border:0.5pt solid #dee0e3;font-size:10pt;font-style:normal;font-weight:normal;vertical-align:middle;word-break:normal;word-wrap:normal;}</style><byte-sheet-html-origin data-id="1737700923024" data-version="4" data-is-embed="true" data-grid-line-hidden="false" data-copy-type="col">
+</style><byte-sheet-html-origin data-id="1737700923024" data-version="4" data-is-embed="true" data-grid-line-hidden="false" data-copy-type="col">
 Purpose | Why and how we use your information | Legal basis | Categories of information
 -- | -- | -- | --
 Operating and administering the Services | Providing and maintaining the content and functionality of the Services. Carrying out obligations arising from our contract with you. Creating your account and profile. Facilitating payments and transactions, including for the purchase of premium features, and managing your rewards. Responding to your inquiries, comments, feedback or questions, and troubleshooting. Managing our relationship with you, which includes sending administrative information to you relating to our Services. | Contractual necessity | Account information. Profile information. Messages and content. Interests and preferences. Payments, transactions, and rewards. Device and network data. Usage data.
