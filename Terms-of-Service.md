@@ -1,4 +1,4 @@
-Terms of Service# 
+# Terms of Service
 Last updated: January 24, 2025
 Welcome to Tokensense!
 We're so happy to have you here. These Terms of Service (“Terms”) govern your use of Tokensense and the software, content, and services (collectively, “Services”) offered through: our website [www.tokensense.ai](http://www.tokensense.ai/) and its subdomains (the “Website”).
