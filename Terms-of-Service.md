@@ -5,11 +5,17 @@ Last updated: June 11, 2025
 Welcome to Tokensense!
 
 We're so happy to have you here. These Terms of Service (“Terms”) govern your use of Tokensense and the software, content, and services (collectively, “Services”) offered through: our website [www.tokensense.ai](http://www.tokensense.ai/) and its subdomains (the “Website”).
-Please read these terms carefully before you start using the Services.
+
+**Please read these terms carefully before you start using the Services.**
+
 The terms “Tokensense,” “us” or “we” refers to INF Hong Kong Limited, a software company with its registered address at Room 13, Smart-Space 3F - Units 908-915, Level 9, Core F, Cyberport 3, No.100 Cyberport Road, Hong Kong. These Terms explain how we collect, use, share, and otherwise process the personal information of users and other individuals in connection with our Services. The term “device” refers to the device which is used to access the Services including but not limited to computers, smartphones and tablets. The term “you” refers to the user of the Services.
+
 When you sign up for any of the Services or otherwise use or access them, you agree to be bound by these Terms and all applicable laws, rules, and regulations. By using the Services, you indicate that you accept these Terms and that you agree to abide by them. If you do not agree to these Terms, please refrain from using the services.
+
 Our contact email address is 【[support@tokensense.ai](mailto:support@tokensense.ai)】. All correspondence to Tokensense including any queries you may have regarding your use of the Services or these Terms should be sent to this contact email address.
-PLEASE NOTE THAT THESE TERMS CONTAIN AN ARBITRATION CLAUSE. EXCEPT FOR CERTAIN TYPES OF DISPUTES MENTIONED IN THE ARBITRATION CLAUSE, YOU AND Tokensense AGREE THAT DISPUTES RELATING TO THESE TERMS OR YOUR USE OF THE SERVICES WILL BE RESOLVED BY MANDATORY BINDING ARBITRATION, AND YOU AND Tokensense WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION LAWSUIT OR CLASS-WIDE ARBITRATION.
+
+**PLEASE NOTE THAT THESE TERMS CONTAIN AN ARBITRATION CLAUSE. EXCEPT FOR CERTAIN TYPES OF DISPUTES MENTIONED IN THE ARBITRATION CLAUSE, YOU AND Tokensense AGREE THAT DISPUTES RELATING TO THESE TERMS OR YOUR USE OF THE SERVICES WILL BE RESOLVED BY MANDATORY BINDING ARBITRATION, AND YOU AND Tokensense WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION LAWSUIT OR CLASS-WIDE ARBITRATION.**
+
 1. OUR SERVICES
 Tokensense offers Crypto Financial Intelligence Service. We reserve the right to modify or discontinue, temporarily or permanently, the Services (or any part thereof) with or without notice. You agree that Tokensense will not be liable to you or to any third party for any modification, suspension or discontinuance of any the Services.
 2. GENERAL PRACTICES REGARDING USE AND STORAGE
