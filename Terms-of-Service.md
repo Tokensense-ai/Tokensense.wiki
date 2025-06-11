@@ -16,15 +16,15 @@ Our contact email address is 【[support@tokensense.ai](mailto:support@tokensens
 
 **PLEASE NOTE THAT THESE TERMS CONTAIN AN ARBITRATION CLAUSE. EXCEPT FOR CERTAIN TYPES OF DISPUTES MENTIONED IN THE ARBITRATION CLAUSE, YOU AND Tokensense AGREE THAT DISPUTES RELATING TO THESE TERMS OR YOUR USE OF THE SERVICES WILL BE RESOLVED BY MANDATORY BINDING ARBITRATION, AND YOU AND Tokensense WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION LAWSUIT OR CLASS-WIDE ARBITRATION.**
 
-1. OUR SERVICES
+## 1. OUR SERVICES
 
 Tokensense offers Crypto Financial Intelligence Service. We reserve the right to modify or discontinue, temporarily or permanently, the Services (or any part thereof) with or without notice. You agree that Tokensense will not be liable to you or to any third party for any modification, suspension or discontinuance of any the Services.
 
-2. GENERAL PRACTICES REGARDING USE AND STORAGE
+## 2. GENERAL PRACTICES REGARDING USE AND STORAGE
 
 You acknowledge that we may establish general practices and limits concerning use of the Services, including without limitation the maximum period of time that data or other content will be retained by the Services and the maximum storage space that will be allotted on our servers on your behalf. You agree that Tokensense has no responsibility or liability for the deletion or failure to store any data or other content maintained or uploaded by the Services. You acknowledge that we reserve the right to terminate accounts that are inactive for an extended period of time. You further acknowledge that we reserve the right to change these general practices and limits at any time, in its sole discretion, with or without notice.
 
-3. CONDITIONS OF USE
+## 3. CONDITIONS OF USE
 
 3.1 User conduct
 
@@ -51,7 +51,7 @@ The Service is for your personal use only. Unless otherwise expressly authorized
 
 If you are under 18, you are not authorized to use the Services, with or without registering.
 
-4. INTELLECTUAL PROPERTY RIGHTS
+## 4. INTELLECTUAL PROPERTY RIGHTS
 
 4.1 Service content, software, and trademarks
 
@@ -77,15 +77,15 @@ If you believe that your User Content that was removed (or to which access was d
 - a statement that you have a good faith belief that the content was removed or disabled as a result of mistake or a misidentification of the content; and
 - your name, address, telephone number, and email address, a statement that you will accept service of process from the person who provided notification of the alleged infringement. If a counter-notice is received by the Copyright Agent, Tokensense will send a copy of the counter-notice to the original complaining party informing that person that it may replace the removed content or cease disabling it in 10 business days. Unless the copyright owner files an action seeking a court order against the content provider, member or user, the removed content may be replaced, or access to it restored, in 10 to 14 business days or more after receipt of the counter-notice, at our sole discretion. Repeat Infringer Policy: In accordance with the DMCA and other applicable law, Tokensense has adopted a policy of terminating, in appropriate circumstances and at Tokensense’s sole discretion, users who are deemed to be repeat infringers. Tokensense may also at its sole discretion limit access to the Services and/or terminate the memberships of any users who infringe any intellectual property rights of others, whether or not there is any repeat infringement.
 
-5. THIRD PARTY WEBSITES
+## 5. THIRD PARTY WEBSITES
 
 The Services may provide, or third parties may provide, links or other access to other sites and resources on the Internet. We have no control over such sites and resources and we are not responsible for and do not endorse such sites and resources. You further acknowledge and agree that Tokensense will not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any content, events, goods or services available on or through any such site or resource. Any dealings you have with third parties found while using the Services are between you and the third party, and you agree that Tokensense is not liable for any loss or claim that you may have against any such third party.
 
-6. SOCIAL NETWORKING SERVICES
+## 6. SOCIAL NETWORKING SERVICES
 
 You may enable, connect or log in to the Services via various online third party services, such as social media and social networking services like Facebook, Instagram or X (“Social Networking Services”). By logging in or directly integrating these Social Networking Services into the Services, we make your online experiences richer and more personalized. To take advantage of this feature and capabilities, we may ask you to authenticate, register for or log into Social Networking Services on the websites of their respective providers. As part of such integration, the Social Networking Services will provide us with access to certain information that you have provided to such Social Networking Services, and we will use, store and disclose such information in accordance with our Privacy Policy. However, please remember that the manner in which Social Networking Services use, store and disclose your information is governed solely by the policies of such third parties, and Tokensense shall have no liability or responsibility for the privacy practices or other actions of any third party site or service that may be enabled within the Service. In addition, Tokensense is not responsible for the accuracy, availability or reliability of any information, content, goods, data, opinions, advice or statements made available in connection with Social Networking Services. As such, Tokensense is not liable for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such Social Networking Services. Tokensense enables these features merely as a convenience and the integration or inclusion of such features does not imply an endorsement or recommendation.
 
-7. WARRANTY, INDEMNITY AND LIABILITY
+## 7. WARRANTY, INDEMNITY AND LIABILITY
 
 7.1 Indemnity and release
 
@@ -99,7 +99,7 @@ YOUR USE OF THE SERVICE IS AT YOUR SOLE RISK. THE SERVICE IS PROVIDED ON AN “A
 
 YOU EXPRESSLY UNDERSTAND AND AGREE THAT Tokensense WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY DAMAGES, OR DAMAGES FOR LOSS OF PROFITS INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF GOODWILL, USE, DATA OR OTHER INTANGIBLE LOSSES (EVEN IF COMPANY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES), WHETHER BASED ON CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY OR OTHERWISE, RESULTING FROM: (I) THE USE OR THE INABILITY TO USE THE SERVICE; (II) THE COST OF PROCUREMENT OF SUBSTITUTE GOODS AND SERVICES RESULTING FROM ANY GOODS, DATA, INFORMATION OR SERVICES PURCHASED OR OBTAINED OR MESSAGES RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH OR FROM THE SERVICE; (III) UNAUTHORIZED ACCESS TO OR ALTERATION OF YOUR TRANSMISSIONS OR DATA; (IV) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON THE SERVICE; OR (V) ANY OTHER MATTER RELATING TO THE SERVICE. IN NO EVENT WILL Tokensense’S TOTAL LIABILITY TO YOU FOR ALL DAMAGES, LOSSES OR CAUSES OF ACTION EXCEED THE AMOUNT YOU HAVE PAID COMPANY IN THE LAST SIX (6) MONTHS, OR, IF GREATER, ONE HUNDRED DOLLARS ($100). SOME JURISDICTIONS DO NOT ALLOW THE DISCLAIMER OR EXCLUSION OF CERTAIN WARRANTIES OR THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES. ACCORDINGLY, SOME OF THE ABOVE LIMITATIONS SET FORTH ABOVE MAY NOT APPLY TO YOU OR BE ENFORCEABLE WITH RESPECT TO YOU. IF YOU ARE DISSATISFIED WITH ANY PORTION OF THE SERVICES OR WITH THESE TERMS OF SERVICE, YOUR SOLE AND EXCLUSIVE REMEDY IS TO DISCONTINUE USE OF THE SERVICES. IF YOU ARE A USER FROM NEW JERSEY, THE FOREGOING SECTIONS TITLED “DISCLAIMER OF WARRANTIES” AND “LIMITATION OF LIABILITY” ARE INTENDED TO BE ONLY AS BROAD AS IS PERMITTED UNDER THE LAWS OF THE STATE OF NEW JERSEY. IF ANY PORTION OF THESE SECTIONS IS HELD TO BE INVALID UNDER THE LAWS OF THE STATE OF NEW JERSEY, THE INVALIDITY OF SUCH PORTION SHALL NOT AFFECT THE VALIDITY OF THE REMAINING PORTIONS OF THE APPLICABLE SECTIONS.
 
-8. DISPUTE RESOLUTION BY BINDING ARBITRATION
+## 8. DISPUTE RESOLUTION BY BINDING ARBITRATION
 
 8.1 Agreement to arbitrate
 
@@ -133,7 +133,7 @@ If a court or the arbitrator decides that any term or provision of this Arbitrat
 
 Notwithstanding any provision in these Terms of Service to the contrary, Tokensense agrees that if it makes any future change to this Arbitration Agreement (other than a change to the Notice Address) while you are a user of the Services, you may reject any such change by sending Tokensense written notice within thirty (30) calendar days of the change to the Notice Address provided above. By rejecting any future change, you are agreeing that you will arbitrate any dispute between us in accordance with the language of this Arbitration Agreement as of the date you first accepted these Terms of Service (or accepted any subsequent changes to these Terms of Service).
 
-9. GENERAL CONDITIONS
+## 9. GENERAL CONDITIONS
 
 9.1 Termination
 
@@ -151,6 +151,6 @@ These Terms of Service constitute the entire agreement between you and Tokensens
 
 These Terms of Service will be governed by the laws of the State of California without regard to its conflict of law provisions. With respect to any disputes or claims not subject to arbitration, as set forth above, you and Tokensense agree to submit to the personal and exclusive jurisdiction of the state and federal courts located within San Francisco County, California. The failure of Tokensense to exercise or enforce any right or provision of these Terms of Service will not constitute a waiver of such right or provision. If any provision of these Terms of Service is found by a court of competent jurisdiction to be invalid, the parties nevertheless agree that the court should endeavor to give effect to the parties’ intentions as reflected in the provision, and the other provisions of these Terms of Service remain in full force and effect. You agree that regardless of any statute or law to the contrary, any claim or cause of action arising out of or related to use of the Services or these Terms of Service must be filed within one (1) year after such claim or cause of action arose or be forever barred. A printed version of this agreement and of any notice given in electronic form will be admissible in judicial or administrative proceedings based upon or relating to this agreement to the same extent and subject to the same conditions as other business documents and records originally generated and maintained in printed form. You may not assign these Terms of Service without the prior written consent of Tokensense, but Tokensense may assign or transfer these Terms of Service, in whole or in part, without restriction. The section titles in these Terms of Service are for convenience only and have no legal or contractual effect. Notices to you may be made via either email or regular mail. The Service may also provide notices to you of changes to these Terms of Service or other matters by displaying notices or links to notices generally on the Service.
 
-10. YOUR PRIVACY
+## 10. YOUR PRIVACY
 
 At Tokensense, we respect the privacy of our users. For details, please see our Privacy Policy. By using the Service, you consent to our collection and use of personal data as outlined therein. QUESTIONS? CONCERNS? SUGGESTIONS? Please contact us at 【[support@tokensense.ai](mailto:support@tokensense.ai)】 to report any violations of these Terms of Service or to ask us any questions regarding these Terms of Service or our Services.
