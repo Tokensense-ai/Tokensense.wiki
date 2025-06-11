@@ -1,7 +1,9 @@
 # Terms of Service
 
 Last updated: June 11, 2025
+
 Welcome to Tokensense!
+
 We're so happy to have you here. These Terms of Service (“Terms”) govern your use of Tokensense and the software, content, and services (collectively, “Services”) offered through: our website [www.tokensense.ai](http://www.tokensense.ai/) and its subdomains (the “Website”).
 Please read these terms carefully before you start using the Services.
 The terms “Tokensense,” “us” or “we” refers to INF Hong Kong Limited, a software company with its registered address at Room 13, Smart-Space 3F - Units 908-915, Level 9, Core F, Cyberport 3, No.100 Cyberport Road, Hong Kong. These Terms explain how we collect, use, share, and otherwise process the personal information of users and other individuals in connection with our Services. The term “device” refers to the device which is used to access the Services including but not limited to computers, smartphones and tablets. The term “you” refers to the user of the Services.
